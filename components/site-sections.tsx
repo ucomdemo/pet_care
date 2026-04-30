@@ -69,16 +69,34 @@ const processSteps = [
 
 const reviews = [
   {
-    body: "第一次帶狗狗來就很安心，美容師會先溫柔跟牠互動，不會急著開始，整理後整個蓬鬆又乾淨。",
+    tag: "貴賓洗護",
+    body: "第一次帶 Momo 來就很放心，美容師會先確認皮膚與毛流狀況，修剪後乾淨蓬鬆，連腳底毛和耳朵也整理得很細。",
     footer: "林小姐，飼主 Momo",
   },
   {
-    body: "我們家貓咪平常很怕吹風，這次居然沒有大崩潰，過程回報也很清楚，真的感受到有在顧情緒。",
+    tag: "柴犬換毛",
+    body: "Cookie 很怕吹風，這裡會分段安撫，節奏抓得很好。結束後毛量明顯輕盈，回家沙發上掉毛也少很多。",
     footer: "周先生，飼主 Cookie",
   },
   {
-    body: "店內環境很舒服，整理完不是只有變漂亮，連耳朵、腳底跟打結問題都一起處理好了，回家照顧輕鬆很多。",
+    tag: "幼貓初體驗",
+    body: "Nori 第一次洗澡原本很緊張，店家會一路回報狀況，也不會硬做流程。洗完香味很舒服，指甲和屁屁毛也處理得很俐落。",
     footer: "陳小姐，飼主 Nori",
+  },
+  {
+    tag: "造型修剪",
+    body: "最喜歡的是溝通很清楚，會先確認想要的臉型和腿部比例。成品不會過度修短，拍照很好看，維持度也比以前久。",
+    footer: "黃小姐，飼主 Latte",
+  },
+  {
+    tag: "敏感肌照護",
+    body: "我們家貓咪皮膚偏敏感，這裡有特別調整洗劑和吹整方式，回家後沒有泛紅或抓癢，整體照護感受非常專業。",
+    footer: "張小姐，飼主 Miu Miu",
+  },
+  {
+    tag: "接送體驗",
+    body: "預約時間準、接送流程也順。最加分的是完成後還會提醒居家梳理重點，不只是洗澡而已，是真的有在幫忙維持狀態。",
+    footer: "王先生，飼主 Poki",
   },
 ];
 
@@ -190,6 +208,8 @@ export function ProcessSection() {
 }
 
 export function ReviewsSection() {
+  const duplicatedReviews = [...reviews, ...reviews];
+
   return (
     <section className="section reviews-section" id="reviews">
       <div className="container">
@@ -197,13 +217,27 @@ export function ReviewsSection() {
           <p className="eyebrow">Reviews</p>
           <h2>飼主們的真實回饋</h2>
         </div>
-        <div className="review-grid">
-          {reviews.map((review) => (
-            <blockquote key={review.footer} className="review-card">
-              <p>{review.body}</p>
-              <footer>{review.footer}</footer>
-            </blockquote>
-          ))}
+        <div className="review-marquee" aria-label="顧客評價輪播">
+          <div className="review-track">
+            {duplicatedReviews.map((review, index) => (
+              <blockquote key={`${review.footer}-${index}`} className="review-card">
+                <div className="review-card-top">
+                  <span className="review-tag">{review.tag}</span>
+                  <span className="review-rating" aria-label="5 out of 5 stars">
+                    ★★★★★
+                  </span>
+                </div>
+                <p>{review.body}</p>
+                <footer>{review.footer}</footer>
+              </blockquote>
+            ))}
+          </div>
+        </div>
+        <div className="review-summary" aria-hidden="true">
+          <span>6 則真實回饋</span>
+          <span>細緻修剪</span>
+          <span>低壓安撫</span>
+          <span>洗護後續建議</span>
         </div>
       </div>
     </section>
@@ -218,8 +252,7 @@ export function LocationSection() {
           <p className="eyebrow">Location</p>
           <h2>好找也好停留</h2>
           <p className="section-copy">
-            工作室位於臺北市松山區復興北路99號14樓，鄰近南京復興站，步行前往便利，
-            周邊也有停車場與路邊停車格，方便接送毛孩來回。
+            工作室位於臺北市松山區復興北路99號14樓，鄰近南京復興站，步行前往便利，周邊也有停車場與路邊停車格，方便接送毛孩來回。
           </p>
           <div className="location-card">
             <p className="location-label">工作室地址</p>
@@ -230,10 +263,7 @@ export function LocationSection() {
           </div>
         </div>
         <figure className="location-map-card">
-          <img
-            src="/assets/pet-location-map-3d.png"
-            alt="咪咪貓貓工作室周邊位置示意圖"
-          />
+          <img src="/assets/pet-location-map-3d.png" alt="咪咪貓貓工作室周邊位置示意圖" />
         </figure>
       </div>
     </section>
