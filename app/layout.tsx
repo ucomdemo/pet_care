@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "沐爪寓所 | 台北寵物美容工作室",
+  title: "咪咪貓貓 | 台北寵物美容工作室",
   description: "提供狗狗與貓咪洗護、美容修剪與局部整理服務的寵物美容工作室。",
 };
 

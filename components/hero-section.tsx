@@ -38,7 +38,7 @@ export function HeroSection() {
           <p className="eyebrow">Luxury Pet Grooming</p>
           <h1>讓每一次梳洗修整，都像毛孩的小型度假。</h1>
           <p className="hero-text">
-            沐爪寓所以安定、細緻、乾淨為核心，提供狗狗與貓咪的洗澡、美容與日常整理服務。
+            咪咪貓貓以安定、細緻、乾淨為核心，提供狗狗與貓咪的洗澡、美容與日常整理服務。
             我們重視毛孩情緒與身體狀態，用舒服的節奏完成每次照護，讓外型整理與安心感同步升級。
           </p>
           <div className="hero-actions">

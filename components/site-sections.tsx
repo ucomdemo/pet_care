@@ -91,7 +91,7 @@ export function Header() {
             🐾
           </span>
           <span>
-            <strong>沐爪寓所</strong>
+            <strong>咪咪貓貓</strong>
             <small>Pet Grooming Studio</small>
           </span>
         </a>
@@ -232,7 +232,7 @@ export function LocationSection() {
         <figure className="location-map-card">
           <img
             src="/assets/pet-location-map-3d.png"
-            alt="沐爪寓所工作室周邊位置示意圖"
+            alt="咪咪貓貓工作室周邊位置示意圖"
           />
         </figure>
       </div>
@@ -244,7 +244,7 @@ export function Footer() {
   return (
     <footer className="site-footer">
       <div className="container footer-row">
-        <p>沐爪寓所 Pet Grooming Studio</p>
+        <p>咪咪貓貓 Pet Grooming Studio</p>
         <p>© {new Date().getFullYear()} Gentle grooming for dogs and cats.</p>
       </div>
     </footer>
