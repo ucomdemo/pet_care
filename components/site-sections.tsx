@@ -69,16 +69,34 @@ const processSteps = [
 
 const reviews = [
   {
+    tag: "貴賓洗護",
     body: "第一次帶狗狗來就很安心，美容師會先溫柔跟牠互動，不會急著開始，整理後整個蓬鬆又乾淨。",
     footer: "林小姐，飼主 Momo",
   },
   {
+    tag: "敏感貓咪",
     body: "我們家貓咪平常很怕吹風，這次居然沒有大崩潰，過程回報也很清楚，真的感受到有在顧情緒。",
     footer: "周先生，飼主 Cookie",
   },
   {
+    tag: "細節照護",
     body: "店內環境很舒服，整理完不是只有變漂亮，連耳朵、腳底跟打結問題都一起處理好了，回家照顧輕鬆很多。",
     footer: "陳小姐，飼主 Nori",
+  },
+  {
+    tag: "造型修剪",
+    body: "最喜歡的是會先確認想要的臉型和長度，修完很有精神，回家拍照怎麼拍都好看。",
+    footer: "王小姐，飼主 Latte",
+  },
+  {
+    tag: "換毛期照護",
+    body: "柴犬換毛期真的很需要這種細緻梳理，做完之後掉毛量少很多，摸起來也更乾爽蓬鬆。",
+    footer: "許先生，飼主 Maru",
+  },
+  {
+    tag: "回訪推薦",
+    body: "已經回訪好幾次，時間掌握穩、接待也很溫柔，每次做完都會提醒後續梳毛和清潔重點。",
+    footer: "劉小姐，飼主 Poki",
   },
 ];
 
@@ -190,6 +208,8 @@ export function ProcessSection() {
 }
 
 export function ReviewsSection() {
+  const duplicatedReviews = [...reviews, ...reviews];
+
   return (
     <section className="section reviews-section" id="reviews">
       <div className="container">
@@ -197,13 +217,27 @@ export function ReviewsSection() {
           <p className="eyebrow">Reviews</p>
           <h2>飼主們的真實回饋</h2>
         </div>
-        <div className="review-grid">
-          {reviews.map((review) => (
-            <blockquote key={review.footer} className="review-card">
-              <p>{review.body}</p>
-              <footer>{review.footer}</footer>
-            </blockquote>
-          ))}
+        <div className="review-marquee" aria-label="顧客評價輪播">
+          <div className="review-track">
+            {duplicatedReviews.map((review, index) => (
+              <blockquote key={`${review.footer}-${index}`} className="review-card">
+                <div className="review-card-top">
+                  <span className="review-tag">{review.tag}</span>
+                  <span className="review-rating" aria-label="5 out of 5 stars">
+                    ★★★★★
+                  </span>
+                </div>
+                <p>{review.body}</p>
+                <footer>{review.footer}</footer>
+              </blockquote>
+            ))}
+          </div>
+        </div>
+        <div className="review-summary" aria-hidden="true">
+          <span>6 則真實評價</span>
+          <span>細緻照護</span>
+          <span>低壓流程</span>
+          <span>回訪推薦</span>
         </div>
       </div>
     </section>
