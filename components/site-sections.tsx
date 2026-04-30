@@ -218,12 +218,12 @@ export function LocationSection() {
           <p className="eyebrow">Location</p>
           <h2>好找也好停留</h2>
           <p className="section-copy">
-            工作室位於台北市大安區安和路一段 99 巷 4 號，步行到捷運站約 6 分鐘，
+            工作室位於臺北市松山區復興北路99號14樓，鄰近南京復興站，步行前往便利，
             周邊也有停車場與路邊停車格，方便接送毛孩來回。
           </p>
           <div className="location-card">
             <p className="location-label">工作室地址</p>
-            <p className="location-address">台北市大安區安和路一段 99 巷 4 號</p>
+            <p className="location-address">臺北市松山區復興北路99號14樓</p>
             <p className="location-note">
               建議提早 5 至 10 分鐘到店，讓毛孩先熟悉空間，也方便現場做基本狀態評估。
             </p>
