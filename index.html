@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>沐光寵藝｜高級寵物美容店</title>
+    <meta
+      name="description"
+      content="沐光寵藝提供高級寵物洗護、美容修剪與舒適候位空間，讓毛孩在細緻照護中完成每一次優雅變身。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700&family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="#top">
+          <span class="brand-mark">M</span>
+          <span>
+            <strong>沐光寵藝</strong>
+            <small>Pet Grooming Studio</small>
+          </span>
+        </a>
+        <nav class="nav-links">
+          <a href="#services">服務項目</a>
+          <a href="#pricing">價目方案</a>
+          <a href="#reviews">顧客評價</a>
+          <a href="#booking">立即預約</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Luxury Pet Grooming</p>
+            <h1>讓毛孩走進一間真正有高級感的美容店。</h1>
+            <p class="hero-text">
+              沐光寵藝以精品沙龍的空間標準規劃迎賓、洗護與休憩區，結合溫柔洗護流程與細節修剪，讓每一次到店都像一場被細心安排的儀式。
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#booking">立即預約體驗</a>
+              <a class="button button-secondary" href="#pricing">查看服務價格</a>
+            </div>
+            <ul class="hero-points">
+              <li>一對一美容師照護</li>
+              <li>精品級洗護與修剪流程</li>
+              <li>安定舒適的高質感店內空間</li>
+            </ul>
+          </div>
+
+          <div class="hero-card">
+            <div class="salon-carousel" id="salonCarousel" aria-label="店內環境輪播">
+              <div class="carousel-track">
+                <article class="carousel-slide is-active">
+                  <img src="assets/salon-reception.png" alt="高級寵物美容店接待櫃台與商品展示區" />
+                  <div class="carousel-overlay">
+                    <span class="photo-tag">Reception Gallery</span>
+                    <h3>迎賓接待區</h3>
+                    <p>以暖金光線、石紋櫃台與精品陳列，建立到店第一眼的高級印象。</p>
+                  </div>
+                </article>
+                <article class="carousel-slide">
+                  <img src="assets/salon-spa.png" alt="高級寵物美容店洗護水療區" />
+                  <div class="carousel-overlay">
+                    <span class="photo-tag">Spa Bath Zone</span>
+                    <h3>洗護水療區</h3>
+                    <p>俐落洗護台與柔和燈光，讓美容前的清潔流程更專業也更安心。</p>
+                  </div>
+                </article>
+                <article class="carousel-slide">
+                  <img src="assets/salon-lounge.png" alt="高級寵物美容店休憩等候區" />
+                  <div class="carousel-overlay">
+                    <span class="photo-tag">Private Lounge</span>
+                    <h3>休憩等候區</h3>
+                    <p>用弧形家具、木質細節與安定氛圍，打造主人與毛孩都能放鬆的候位區。</p>
+                  </div>
+                </article>
+              </div>
+
+              <div class="carousel-controls" aria-label="輪播控制">
+                <button class="carousel-arrow" type="button" data-carousel-prev aria-label="上一張">←</button>
+                <div class="carousel-dots" aria-label="輪播頁籤">
+                  <button class="carousel-dot is-active" type="button" data-carousel-dot="0" aria-label="顯示迎賓接待區"></button>
+                  <button class="carousel-dot" type="button" data-carousel-dot="1" aria-label="顯示洗護水療區"></button>
+                  <button class="carousel-dot" type="button" data-carousel-dot="2" aria-label="顯示休憩等候區"></button>
+                </div>
+                <button class="carousel-arrow" type="button" data-carousel-next aria-label="下一張">→</button>
+              </div>
+            </div>
+
+            <div class="hero-note">
+              <strong>店內環境導覽</strong>
+              <p>首頁輪播以三張 Image2 生成的店內空間視覺，分別展示迎賓、洗護與休憩區域，完整呈現高級寵物美容店的空間風格。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="highlights">
+        <div class="container highlight-grid">
+          <article>
+            <h2>安定而明亮</h2>
+            <p>從候位區到美容區皆以柔和光線與低飽和材質搭配，降低毛孩初次到店的不安感。</p>
+          </article>
+          <article>
+            <h2>精品級洗護</h2>
+            <p>選用品質穩定的洗護用品與分區流程，照顧不同膚質、毛量與品種需求。</p>
+          </article>
+          <article>
+            <h2>細節修剪美感</h2>
+            <p>依照臉型、毛流與主人喜好調整修剪比例，讓毛孩保持乾淨也保有個性。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="services">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Services</p>
+            <h2>服務項目</h2>
+          </div>
+          <div class="service-grid">
+            <article class="service-card">
+              <span>01</span>
+              <h3>基礎洗護美容</h3>
+              <p>包含潔耳、修甲、剃腳底毛、基礎梳整與吹整，適合固定保養需求。</p>
+            </article>
+            <article class="service-card">
+              <span>02</span>
+              <h3>造型修剪</h3>
+              <p>依犬貓品種、毛量與輪廓客製修剪，打造乾淨有精神的整體外型。</p>
+            </article>
+            <article class="service-card">
+              <span>03</span>
+              <h3>舒緩水療</h3>
+              <p>以溫和洗護流程搭配舒緩按摩，改善毛髮蓬鬆度與肌膚清潔感受。</p>
+            </article>
+            <article class="service-card">
+              <span>04</span>
+              <h3>幼齡適應美容</h3>
+              <p>透過短時段接觸與分段流程，幫助初次美容的毛孩建立安心經驗。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section pricing-section" id="pricing">
+        <div class="container pricing-layout">
+          <div>
+            <p class="eyebrow">Pricing</p>
+            <h2>透明清楚的服務價格</h2>
+            <p class="section-copy">
+              價格依體型、毛量與造型需求略有調整，首次預約可先提供毛孩品種與近照，我們會協助估價與安排適合時段。
+            </p>
+          </div>
+          <div class="pricing-card">
+            <div class="price-row">
+              <span>小型犬基礎洗護</span>
+              <strong>NT$900 起</strong>
+            </div>
+            <div class="price-row">
+              <span>中型犬基礎洗護</span>
+              <strong>NT$1,500 起</strong>
+            </div>
+            <div class="price-row">
+              <span>精緻造型修剪</span>
+              <strong>NT$1,400 起</strong>
+            </div>
+            <div class="price-row">
+              <span>舒緩水療美容</span>
+              <strong>NT$1,800 起</strong>
+            </div>
+            <div class="price-row">
+              <span>局部修整加購</span>
+              <strong>NT$300 起</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section process-section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Process</p>
+            <h2>預約到完成的流程</h2>
+          </div>
+          <div class="timeline">
+            <article>
+              <span>1</span>
+              <h3>線上預約</h3>
+              <p>先提供品種、體型與服務需求，方便安排美容師與時段。</p>
+            </article>
+            <article>
+              <span>2</span>
+              <h3>到店評估</h3>
+              <p>美容前確認毛況、皮膚狀態與想要的造型方向。</p>
+            </article>
+            <article>
+              <span>3</span>
+              <h3>分區洗護美容</h3>
+              <p>依照洗護、吹整、修剪流程分段進行，減少毛孩壓力。</p>
+            </article>
+            <article>
+              <span>4</span>
+              <h3>完成交付</h3>
+              <p>整理完成後說明居家保養重點，並提供下次回店建議。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reviews-section" id="reviews">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Reviews</p>
+            <h2>主人們的回饋</h2>
+          </div>
+          <div class="review-grid">
+            <blockquote class="review-card">
+              <p>第一次來就被空間驚艷到，環境很安靜，美容師也會先仔細說明，毛孩回家後摸起來很柔順。</p>
+              <footer>王小姐，飼主 Momo</footer>
+            </blockquote>
+            <blockquote class="review-card">
+              <p>候位區不會有壓迫感，洗護後的修剪線條很乾淨，整體質感比一般寵物美容店更細膩。</p>
+              <footer>陳先生，飼主 Cookie</footer>
+            </blockquote>
+            <blockquote class="review-card">
+              <p>幼犬第一次美容原本很擔心，但店家流程很溫和，從進門到完成都能感受到他們對細節的重視。</p>
+              <footer>林小姐，飼主 Nori</footer>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <section class="section location-section" id="location">
+        <div class="container location-layout">
+          <div class="location-copy">
+            <p class="eyebrow">Location</p>
+            <h2>來店位置</h2>
+            <p class="section-copy">
+              店家地址已更新為臺北市松山區復興北路99號14樓，位於南京復興站周邊，前往大樓後可直接搭乘電梯至 14 樓。
+            </p>
+            <div class="location-card">
+              <p class="location-label">店家地址</p>
+              <p class="location-address">臺北市松山區復興北路99號14樓</p>
+              <p class="location-note">可參考右側地圖上的肉球定位點與腳印路線辨識位置。</p>
+            </div>
+          </div>
+          <figure class="location-map-card">
+            <img src="assets/pet-location-map-3d.png" alt="3D 寵物風格的店家位置地圖，標示臺北市松山區復興北路99號14樓" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="section booking-section" id="booking">
+        <div class="container booking-layout">
+          <div>
+            <p class="eyebrow">Booking</p>
+            <h2>預約諮詢</h2>
+            <p class="section-copy">
+              可透過電話或 Line 提供毛孩資訊與想要的服務內容，我們會依照體型、毛況與時段安排最適合的美容流程。
+            </p>
+            <div class="contact-list">
+              <a href="tel:02-1234-5678">02-1234-5678</a>
+              <a href="https://example.com" target="_blank" rel="noreferrer">Line 線上客服</a>
+              <span>臺北市松山區復興北路99號14樓</span>
+              <span>營業時間：10:00 - 19:00，每週二公休</span>
+            </div>
+          </div>
+          <form class="booking-card">
+            <label>
+              毛孩名字
+              <input type="text" placeholder="例如：Momo" />
+            </label>
+            <label>
+              品種與體型
+              <input type="text" placeholder="例如：貴賓犬 / 小型犬" />
+            </label>
+            <label>
+              想預約的服務
+              <select>
+                <option>基礎洗護美容</option>
+                <option>造型修剪</option>
+                <option>舒緩水療</option>
+                <option>幼齡適應美容</option>
+              </select>
+            </label>
+            <label>
+              備註
+              <textarea rows="4" placeholder="可填寫毛況、個性或希望造型方向"></textarea>
+            </label>
+            <button class="button button-primary" type="button" id="bookingButton">
+              送出預約需求
+            </button>
+            <p class="form-note" id="formNote">送出後我們會在營業時間內以電話或 Line 與您確認預約細節。</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-row">
+        <p>沐光寵藝 Pet Grooming Studio</p>
+        <p>© <span id="year"></span> Gentle grooming for dogs and cats.</p>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
