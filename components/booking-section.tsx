@@ -40,6 +40,17 @@ const socialLinks = [
 
 export function BookingSection() {
   const [isSent, setIsSent] = useState(false);
+  const tomorrowAtNine = new Date();
+  tomorrowAtNine.setDate(tomorrowAtNine.getDate() + 1);
+  tomorrowAtNine.setHours(9, 0, 0, 0);
+  const defaultBookingDateTime = `${tomorrowAtNine.getFullYear()}-${String(
+    tomorrowAtNine.getMonth() + 1,
+  ).padStart(2, "0")}-${String(tomorrowAtNine.getDate()).padStart(
+    2,
+    "0",
+  )}T${String(tomorrowAtNine.getHours()).padStart(2, "0")}:${String(
+    tomorrowAtNine.getMinutes(),
+  ).padStart(2, "0")}`;
 
   return (
     <section className="section booking-section" id="booking">
@@ -98,6 +109,10 @@ export function BookingSection() {
                 <option key={option}>{option}</option>
               ))}
             </select>
+          </label>
+          <label>
+            預約日期
+            <input type="datetime-local" defaultValue={defaultBookingDateTime} />
           </label>
           <label>
             備註需求
